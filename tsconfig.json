@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/app/index.jsx", "components/AddProduct.jsx", "components/ConfirmDeleteModal.jsx", "components/EditProductModal.jsx", "components/GlobalProductModal.jsx", "components/ProductList.jsx", "components/Scanner.jsx"  ]
 }
